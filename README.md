@@ -1,16 +1,19 @@
-# 🚀 TaskFlow – Smart Task Management App
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge](https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge)" alt="TaskFlow"/> \</p>
 
-\<h3 align="center">✨ Plan Better. Stay Organized. Get Things Done.\</h3>
+🚀 TaskFlow – Smart Task Management App
 
-\<p align="center"> A modern and responsive task management application built with React.js to organize daily activities, manage deadlines, set reminders, and track productivity. \</p>
+<p align="center">   <img src="https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge" alt="TaskFlow"/> </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)" alt="React"/>   \<img src="[https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square\&logo=vite\&logoColor=white)" alt="Vite"/>   \<img src="[https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)" alt="Completed"/> \</p>
+<h3 align="center">✨ Plan Better. Stay Organized. Get Things Done.</h3>
+
+<p align="center"> A modern and responsive task management application built with React.js to organize daily activities, manage deadlines, set reminders, and track productivity. </p>
+
+<p align="center">   <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>   <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>   <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>   <img src="https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square" alt="Completed"/> </p>
 
 ---
 
 ## 📌 Table of Contents
+
 
 - [🌟 About the Project](#-about-the-project)
 - [✨ Features](#-features)
