@@ -1,14 +1,12 @@
 # 🚀 TaskFlow – Smart Task Management App
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge](https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge)" alt="TaskFlow"/>
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge](https://img.shields.io/badge/TaskFlow-Manage%20Smarter-5145CD?style=for-the-badge)" alt="TaskFlow"/> \</p>
 
 \<h3 align="center">✨ Plan Better. Stay Organized. Get Things Done.\</h3>
 
-\<p align="center">   A modern and responsive task management application built with React.js to organize daily activities, manage deadlines, set reminders, and track productivity. \</p>
+\<p align="center"> A modern and responsive task management application built with React.js to organize daily activities, manage deadlines, set reminders, and track productivity. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)" alt="React"/>   \<img src="[https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square\&logo=vite\&logoColor=white)" alt="Vite"/>   \<img src="[https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)" alt="Completed"/> \</p>
 
 ---
 
@@ -280,19 +278,30 @@ Developing TaskFlow helped me gain practical experience in:
 - 🧩 Structuring a multi-page React application.
 
 ---
-
 ## 👩‍💻 Developer
 
-\<p align="center">   \<b>✨ Aishwarya Kesarkar ✨\</b>   \<br/>   Computer Science Graduate | Frontend Developer \</p>
+<p align="center">
+  <b>✨ Aishwarya Kesarkar ✨</b>
+  <br/>
+  Computer Science Graduate | Frontend Developer
+</p>
 
-\<p align="center">   \<a href="[https://github.com/aishwaryakesarkar599-arch](https://github.com/aishwaryakesarkar599-arch)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/aishwarya-kesarkar-578439342/](https://www.linkedin.com/in/aishwarya-kesarkar-578439342/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/aishwaryakesarkar599-arch">
+    GitHub Profile
+  </a>
+  |
+  <a href="https://www.linkedin.com/in/aishwarya-kesarkar-578439342/">
+    LinkedIn
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find TaskFlow useful, please consider giving this repository a star!
-&#x20; \<br/>\<br/>
-&#x20; Built with ❤️, ☕ and React.js
-&#x20; \<br/>
-&#x20; \<b>TaskFlow — Turn Your Tasks Into Achievements! 🚀\</b>
-\</p>
+<p align="center">
+  ⭐ If you find TaskFlow useful, please consider giving this repository a star!
+  <br/><br/>
+  Built with ❤️, ☕ and React.js
+  <br/>
+  <b>TaskFlow — Turn Your Tasks Into Achievements! 🚀</b>
+</p>
